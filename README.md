@@ -6,13 +6,17 @@ Serial entrepreneur and relentless go-getter, continuously searching for the nex
 
 ## My companies
 
-**Mydland Collective Inc.** (say it "Midland") is the parent company. It owns the three below.
+**Mydland Collective Inc.** is the parent company. It owns the three below.
 
 ### Elmcrest Management and Consulting (EMC)
 
-A management and consulting company for residential and commercial construction. Built by tradespeople for tradespeople.
+A management and consulting company for residential and commercial contractors, and a software developer. Built by tradespeople for tradespeople.
 
-EMC takes on construction consulting, such as constructability studies for architects. Its main focus right now is AI consulting for contractors, and its upcoming product, **Ripple.**
+EMC does management and consulting for the architecture, engineering and construction (AEC) industry. Its current focus is bringing that industry into the modern age.
+
+- **Construction consulting**, such as constructability studies for architects.
+- **AI consulting** for contractors.
+- **Software development**, led by its upcoming product, **Ripple.**
 
 **Ripple.** is a world-class, voice-first AI harness for construction project management. It brings 6D scheduling, seamless communication and streamlined workflows into one system.
 
