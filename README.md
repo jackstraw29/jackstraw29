@@ -22,6 +22,16 @@ This is my public bench. I put skills and agents here for friends and colleagues
 
 Start here: **[toolbelt](https://github.com/jackstraw29/toolbelt)**. The first skill is Brand Book Builder, which builds your brand by showing you real examples and letting you point at what you like.
 
+## Where these run
+
+Everything here is written in the open Agent Skills format, so it is designed to run in **Claude, ChatGPT or Codex**. I build and test on Claude first. If something acts up on the others, tell me.
+
+## What plan you need
+
+- Most skills run on whatever model your plan gives you.
+- Some agents are orchestrators. One model runs the job and hands the smaller tasks to smaller, cheaper models as needed.
+- Where a skill or agent calls for a top model on a certain step, you may need a higher paid plan, such as Claude Pro, Max or Ultra, to get everything. On a lower plan it uses the best model you have and tells you what it could not do.
+
 ## Send feedback
 
 Every skill asks before it sends anything. If you say yes, it emails me a short note at bronson@elmcrestmc.com. You can also open an issue on the repo.
