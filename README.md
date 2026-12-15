@@ -1,16 +1,28 @@
-# Hi, I'm Bronson
+# Bronson Lyon
+
+**Owner and founder, Mydland Collective Inc.**
 
 Serial entrepreneur and relentless go-getter, continuously searching for the next great thing. I came up in the trades and construction management. Now I build companies, and the AI tools that run them.
 
-## What I own
+## My companies
 
-I am the owner of **Mydland Collective Inc.** (say it "Midland"), the parent company of:
+**Mydland Collective Inc.** (say it "Midland") is the parent company. It owns the three below.
 
-| Company | What it is |
-|---|---|
-| **Elmcrest Management and Consulting (EMC)** | AI integration and software for general contractors and subcontractors. Built by tradespeople for tradespeople, to fix the break between the field and the office. |
-| **Elmcrest Farms** | Our family farm, reopening as an agritourism destination. |
-| **HayBarn Beer Co.** | A farm-to-table brewery being built on the farm. |
+### Elmcrest Management and Consulting (EMC)
+
+AI integration and software for general contractors and subcontractors, and consulting for the wider building industry. Built by tradespeople for tradespeople.
+
+- We fix the break between the field and the office.
+- We start by finding a contractor's real bottlenecks, build around how the team already works, and improve it month over month.
+- Contractors pick the pieces they need, and they decide how much the AI does on its own.
+
+### Elmcrest Farms
+
+Our 85-acre family farm, reopening to the public as an agritourism destination, sunflower maze included.
+
+### HayBarn Beer Co.
+
+A farm-to-table brewery being built on the farm.
 
 ## What I am building
 
