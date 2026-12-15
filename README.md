@@ -14,7 +14,9 @@ A management and consulting company for residential and commercial construction.
 
 EMC takes on construction consulting, such as constructability studies for architects. Its main focus right now is AI consulting for contractors, and its upcoming product, **Ripple.**
 
-**Ripple.** is a world-class AI harness and the world's first voice-first construction project management software. It is built for high-performance construction teams and contractors who want 6D scheduling, seamless communication and streamlined workflows, on projects where timeline, quality and execution are paramount.
+**Ripple.** is a world-class, voice-first AI harness for construction project management. It brings 6D scheduling, seamless communication and streamlined workflows into one system.
+
+It is built for high-performing teams working at the cutting edge of technology, on projects where timeline, quality and execution are paramount: mission-critical builds, ultra-high-end custom work, and any contractor who holds their jobs to that standard.
 
 ### Elmcrest Farms
 
