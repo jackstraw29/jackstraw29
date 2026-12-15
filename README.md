@@ -22,9 +22,9 @@ This is my public bench. I put skills and agents here for friends and colleagues
 
 Start here: **[toolbelt](https://github.com/jackstraw29/toolbelt)**. The first skill is Brand Book Builder, which builds your brand by showing you real examples and letting you point at what you like.
 
-## Where these run
+## What I build on
 
-Everything here is written in the open Agent Skills format, so it is designed to run in **Claude, ChatGPT or Codex**. I build and test on Claude first. If something acts up on the others, tell me.
+Right now I build mostly on **GPT-6.3 Astra** and **Claude Fable 5.2**. The skills and agents here use the open Agent Skills format, so you can run them in ChatGPT, Codex or Claude either way.
 
 ## What plan you need
 
