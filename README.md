@@ -24,4 +24,4 @@ Start here: **[toolbelt](https://github.com/jackstraw29/toolbelt)**. The first s
 
 ## Send feedback
 
-Every skill asks before it sends anything. If you say yes, it emails me a short note at bronson@elmcresthomes.com. You can also open an issue on the repo.
+Every skill asks before it sends anything. If you say yes, it emails me a short note at bronson@elmcrestmc.com. You can also open an issue on the repo.
