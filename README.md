@@ -18,7 +18,7 @@ EMC does management and consulting for the architecture, engineering and constru
 - **AI consulting and integration** for contractors.
 - **Construction software R&D**, led by **Ripple.**
 
-**Ripple.** is a world-class, voice-first AI harness for construction project management. It brings 6D scheduling, seamless communication and streamlined workflows into one system.
+**Ripple.** is a world-class, voice-first AI operating system for construction and building management. It brings 6D scheduling, seamless communication and streamlined workflows into one system.
 
 It is built for high-performing teams working at the cutting edge of technology, on projects where timeline, quality and execution are paramount. That means contractors who take on mission-critical builds and ultra-high-end projects, and contractors who hold themselves and their teams to those higher standards.
 
