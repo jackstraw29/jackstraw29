@@ -10,11 +10,11 @@ Serial entrepreneur and relentless go-getter, continuously searching for the nex
 
 ### Elmcrest Management and Consulting (EMC)
 
-AI integration and software for general contractors and subcontractors, and consulting for the wider building industry. Built by tradespeople for tradespeople.
+A management and consulting company for residential and commercial construction. Built by tradespeople for tradespeople.
 
-- We fix the break between the field and the office.
-- We start by finding a contractor's real bottlenecks, build around how the team already works, and improve it month over month.
-- Contractors pick the pieces they need, and they decide how much the AI does on its own.
+EMC takes on construction consulting, such as constructability studies for architects. Its main focus right now is AI consulting for contractors, and its upcoming product, **Ripple.**
+
+**Ripple.** is a world-class AI harness and the world's first voice-first construction project management software. It is built for high-performance construction teams and contractors who want 6D scheduling, seamless communication and streamlined workflows, on projects where timeline, quality and execution are paramount.
 
 ### Elmcrest Farms
 
