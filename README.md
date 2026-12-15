@@ -12,11 +12,11 @@ Serial entrepreneur and relentless go-getter, continuously searching for the nex
 
 A management and consulting company for residential and commercial contractors, and a software developer. Built by tradespeople for tradespeople.
 
-EMC does management and consulting for the architecture, engineering and construction (AEC) industry. Its current focus is bringing that industry into the modern age.
+EMC does management and consulting for the architecture, engineering and construction (AEC) industry. Its current focus is bringing that industry into the modern age through AI integrations, with its flagship product, **Ripple.**, currently in development.
 
 - **Construction consulting**, such as constructability studies for architects.
 - **AI consulting** for contractors.
-- **Software development**, led by its upcoming product, **Ripple.**
+- **Software development**, led by **Ripple.**
 
 **Ripple.** is a world-class, voice-first AI harness for construction project management. It brings 6D scheduling, seamless communication and streamlined workflows into one system.
 
@@ -24,11 +24,11 @@ It is built for high-performing teams working at the cutting edge of technology,
 
 ### Elmcrest Farms
 
-Our 85-acre family farm, reopening to the public as an agritourism destination, sunflower maze included.
+An 85-acre family farm in New Jersey, reopening to the public in summer 2027, with plans to revolutionize the modern agritourism experience.
 
 ### HayBarn Beer Co.
 
-A farm-to-table brewery being built on the farm.
+A New Jersey farm-to-table beer company on Elmcrest Farms. Its brick-and-mortar venue and taproom, now in the works, will be open to the public and focused on great beer and live music.
 
 ## What I am building
 
