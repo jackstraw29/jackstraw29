@@ -1,6 +1,6 @@
 # Hi, I'm Bronson
 
-Second-generation carpenter, builder, entrepreneur and founder. I spent my career in the trades and construction management. Now I build companies, and the AI tools that run them.
+Serial entrepreneur, founder and relentless go-getter. I came up in the trades and construction management. Now I build companies, and the AI tools that run them.
 
 ## What I own
 
