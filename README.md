@@ -1,6 +1,6 @@
 # Hi, I'm Bronson
 
-Serial entrepreneur, founder and relentless go-getter. I came up in the trades and construction management. Now I build companies, and the AI tools that run them.
+Serial entrepreneur and relentless go-getter, continuously searching for the next great thing. I came up in the trades and construction management. Now I build companies, and the AI tools that run them.
 
 ## What I own
 
