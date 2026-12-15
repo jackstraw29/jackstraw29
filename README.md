@@ -15,7 +15,7 @@ A management and consulting company for residential and commercial contractors, 
 EMC does management and consulting for the architecture, engineering and construction (AEC) industry. Its current focus is bringing that industry into the modern age through AI integrations, with its flagship product, **Ripple.**, currently in development.
 
 - **Construction consulting**, such as constructability studies for architects.
-- **AI consulting** for contractors.
+- **AI consulting and integration** for contractors.
 - **Software development**, led by **Ripple.**
 
 **Ripple.** is a world-class, voice-first AI harness for construction project management. It brings 6D scheduling, seamless communication and streamlined workflows into one system.
