@@ -16,7 +16,7 @@ EMC takes on construction consulting, such as constructability studies for archi
 
 **Ripple.** is a world-class, voice-first AI harness for construction project management. It brings 6D scheduling, seamless communication and streamlined workflows into one system.
 
-It is built for high-performing teams working at the cutting edge of technology, on projects where timeline, quality and execution are paramount: mission-critical builds, ultra-high-end custom work, and any contractor who holds their jobs to that standard.
+It is built for high-performing teams working at the cutting edge of technology, on projects where timeline, quality and execution are paramount. That means contractors who take on mission-critical builds and ultra-high-end projects, and contractors who hold themselves and their teams to those higher standards.
 
 ### Elmcrest Farms
 
